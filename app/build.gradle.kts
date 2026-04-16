@@ -37,9 +37,6 @@ android {
 
 dependencies {
     implementation("com.google.ar:core:1.46.0")
-    implementation("com.google.android.filament:filament-android:1.54.4")
-    implementation("com.google.android.filament:gltfio-android:1.54.4")
-    implementation("com.google.android.filament:filament-utils-android:1.54.4")
     implementation("androidx.core:core-ktx:1.12.0")
     implementation("androidx.appcompat:appcompat:1.6.1")
     implementation("com.google.android.material:material:1.11.0")
